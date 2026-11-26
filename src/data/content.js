@@ -32,7 +32,7 @@ export const siteSEO = {
 
 export const services = [
   { title: 'PC Maintenance & Performance Boost', copy: 'Hardware and software troubleshooting, diagnostics, maintenance and speed improvements.', icon: Laptop },
-  { title: 'OS & Software Installation', copy: 'Windows setup, drivers and essential software installation.', icon: Cpu },
+  { title: 'Windows 10 & 11 Installation', copy: 'Windows 10 and 11 installation, setup and driver configuration.', icon: Cpu },
   { title: 'Microsoft Office Setup', copy: 'Installation and configuration for Microsoft Office and everyday tools.', icon: Wrench },
   { title: 'Data Recovery', copy: 'Recover important files and secure your data when it matters most.', icon: HardDrive },
   { title: 'Virus & Malware Removal', copy: 'Remove threats and keep your system safe and protected.', icon: ShieldCheck },
