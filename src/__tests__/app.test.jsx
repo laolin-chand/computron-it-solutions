@@ -15,7 +15,7 @@ beforeEach(() => {
 test('shows the brand promise and core service', () => {
   renderApp();
   expect(screen.getByRole('heading', { name: /making your pc\s*run smarter/i })).toBeInTheDocument();
-  expect(screen.getByText('PC Maintenance')).toBeInTheDocument();
+  expect(screen.getByText('PC Maintenance & Performance Boost')).toBeInTheDocument();
   expect(screen.getByText(/data recovery/i)).toBeInTheDocument();
   expect(screen.getByRole('heading', { name: 'Making Your PC Run Smarter' })).toBeInTheDocument();
 });

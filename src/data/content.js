@@ -1,4 +1,4 @@
-import { Cpu, Gauge, HardDrive, Laptop, ShieldCheck, Wrench } from 'lucide-react';
+import { Cpu, HardDrive, Laptop, ShieldCheck, Wrench } from 'lucide-react';
 
 export const contacts = {
   primary: { display: '848 9254', phone: '+6798489254', whatsapp: '6798489254' },
@@ -31,10 +31,9 @@ export const siteSEO = {
 };
 
 export const services = [
-  { title: 'PC Maintenance', copy: 'Hardware and software troubleshooting, diagnostics and complete maintenance.', icon: Laptop },
+  { title: 'PC Maintenance & Performance Boost', copy: 'Hardware and software troubleshooting, diagnostics, maintenance and speed improvements.', icon: Laptop },
   { title: 'OS & Software Installation', copy: 'Windows setup, drivers and essential software installation.', icon: Cpu },
   { title: 'Microsoft Office Setup', copy: 'Installation and configuration for Microsoft Office and everyday tools.', icon: Wrench },
-  { title: 'PC Performance Boost', copy: 'Speed up your slow PC and improve its overall performance.', icon: Gauge },
   { title: 'Data Recovery', copy: 'Recover important files and secure your data when it matters most.', icon: HardDrive },
   { title: 'Virus & Malware Removal', copy: 'Remove threats and keep your system safe and protected.', icon: ShieldCheck },
 ];
