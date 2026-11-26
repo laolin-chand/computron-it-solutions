@@ -1,0 +1,15 @@
+{
+  "name": "Computron Solutions",
+  "short_name": "Computron",
+  "description": "PC maintenance, data recovery and technical support in Nakasi, Fiji.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "lang": "en-FJ",
+  "icons": [{
+    "src": "/assets/computron-logo.png",
+    "sizes": "any",
+    "type": "image/png"
+  }]
+}
